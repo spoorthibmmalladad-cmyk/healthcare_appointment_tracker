@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f6fbfb">
+  <title>Create Patient Account | MediCare</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body class="auth-page">
+  <aside class="auth-side auth-side-patient">
+    <div class="auth-side-top">
+      <a class="home-nav-link" href="index.html"><span class="home-nav-arrow" aria-hidden="true">←</span><svg class="home-nav-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="m3 8 7-5 7 5v8a1 1 0 0 1-1 1h-4v-5H8v5H4a1 1 0 0 1-1-1V8Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg><span>Back to Home</span></a>
+      <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 40 40" fill="none"><rect width="40" height="40" rx="13" fill="currentColor"/><path d="M20 9v22M9 20h22" stroke="white" stroke-width="4" stroke-linecap="round"/></svg></span><span>Medi<span>Care</span></span></a>
+    </div>
+    <div class="auth-side-copy"><span class="section-kicker">Welcome to MediCare</span><h1>Your care journey, a little simpler.</h1><p>Create your patient account to get started with a more convenient way to manage your healthcare appointments.</p></div>
+    <span class="auth-side-footer">© <span class="auth-year">2026</span> MediCare · Made with care</span>
+  </aside>
+  <main class="auth-main">
+    <div class="auth-panel">
+      <span class="section-kicker">Patient portal</span>
+      <h2>Create your account</h2>
+      <p>Enter your details to set up your patient account.</p>
+      <form class="auth-form" id="patient-register-form" novalidate>
+        <label for="register-name">Full name</label>
+        <input id="register-name" name="name" type="text" placeholder="e.g. Alex Morgan" autocomplete="name" required minlength="2">
+        <label for="register-email">Email address</label>
+        <input id="register-email" name="email" type="email" placeholder="you@example.com" autocomplete="email" required>
+        <label for="register-password">Password</label>
+        <div class="password-field">
+          <input id="register-password" name="password" type="password" placeholder="At least 8 characters" autocomplete="new-password" required minlength="8">
+          <button class="password-toggle" type="button" data-password-toggle="register-password" aria-label="Show password" aria-pressed="false">Show</button>
+        </div>
+        <label for="register-confirm-password">Confirm password</label>
+        <input id="register-confirm-password" name="confirmPassword" type="password" placeholder="Enter your password again" autocomplete="new-password" required minlength="8">
+        <button class="button button-primary" type="submit">Create account <span aria-hidden="true">→</span></button>
+        <p class="auth-feedback" id="patient-register-feedback" role="status" aria-live="polite"></p>
+      </form>
+      <p class="auth-switch">Already have an account? <a href="patient-login.html">Patient login</a></p>
+      <p class="auth-demo-note">College demo only: account details are stored in this browser's localStorage. Do not use real or reused passwords.</p>
+    </div>
+  </main>
+</body>
+</html>

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f6fbfb">
+  <title>Book Your Appointment | MediCare</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body class="dashboard-page booking-page">
+  <header class="dashboard-header booking-header">
+    <a class="brand" href="patient-dashboard.html"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 40 40" fill="none"><rect width="40" height="40" rx="13" fill="currentColor"/><path d="M20 9v22M9 20h22" stroke="white" stroke-width="4" stroke-linecap="round"/></svg></span><span>Medi<span>Care</span></span></a>
+    <div class="dashboard-header-actions"><span class="portal-label">Welcome, <strong id="booking-patient-name">Patient</strong></span><button class="button button-outline button-small" id="patient-logout" type="button">Log out</button></div>
+  </header>
+  <main class="booking-main" id="booking-page" hidden>
+    <a class="auth-back" href="patient-dashboard.html"><span aria-hidden="true">←</span> Back to Dashboard</a>
+    <section class="booking-intro">
+      <span class="section-kicker">Personalized care starts here</span>
+      <h1>Book Your Appointment</h1>
+      <p>Choose a doctor, find a time that works for you, and tell us how we can help.</p>
+    </section>
+    <form class="booking-form" id="appointment-form" novalidate>
+      <section class="booking-step">
+        <div class="booking-step-heading"><span>01</span><div><h2>Choose your doctor</h2><p>Select a care professional to see available appointment times.</p></div></div>
+        <div class="booking-doctors" id="booking-doctors">
+          <button class="booking-doctor" type="button" data-doctor-id="olivia-bennett" aria-pressed="false">
+            <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&amp;fit=crop&amp;w=220&amp;h=240&amp;q=82" alt="Dr. Olivia Bennett" loading="lazy">
+            <span class="booking-doctor-info"><strong>Dr. Olivia Bennett</strong><small>Cardiology</small><small>MD, FACC</small><b>$120 <span>consultation</span></b></span>
+          </button>
+          <button class="booking-doctor" type="button" data-doctor-id="ethan-carter" aria-pressed="false">
+            <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&amp;fit=crop&amp;w=220&amp;h=240&amp;q=82" alt="Dr. Ethan Carter" loading="lazy">
+            <span class="booking-doctor-info"><strong>Dr. Ethan Carter</strong><small>General Medicine</small><small>MD, Internal Medicine</small><b>$95 <span>consultation</span></b></span>
+          </button>
+          <button class="booking-doctor" type="button" data-doctor-id="sophia-chen" aria-pressed="false">
+            <img src="https://images.unsplash.com/photo-1594824476967-48c8b964273f?auto=format&amp;fit=crop&amp;w=220&amp;h=240&amp;q=82" alt="Dr. Sophia Chen" loading="lazy">
+            <span class="booking-doctor-info"><strong>Dr. Sophia Chen</strong><small>Pediatrics</small><small>MD, FAAP</small><b>$100 <span>consultation</span></b></span>
+          </button>
+          <button class="booking-doctor" type="button" data-doctor-id="noah-williams" aria-pressed="false">
+            <img src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&amp;fit=crop&amp;w=220&amp;h=240&amp;q=82" alt="Dr. Noah Williams" loading="lazy">
+            <span class="booking-doctor-info"><strong>Dr. Noah Williams</strong><small>Dental Care</small><small>DDS</small><b>$110 <span>consultation</span></b></span>
+          </button>
+          <button class="booking-doctor" type="button" data-doctor-id="maya-patel" aria-pressed="false">
+            <img src="https://images.unsplash.com/photo-1622902046580-2b47f47f5471?auto=format&amp;fit=crop&amp;w=220&amp;h=240&amp;q=82" alt="Dr. Maya Patel" loading="lazy">
+            <span class="booking-doctor-info"><strong>Dr. Maya Patel</strong><small>Dermatology</small><small>MD, FAAD</small><b>$115 <span>consultation</span></b></span>
+          </button>
+          <button class="booking-doctor" type="button" data-doctor-id="james-wilson" aria-pressed="false">
+            <img src="https://images.unsplash.com/photo-1551601651-2a8555f1a136?auto=format&amp;fit=crop&amp;w=220&amp;h=240&amp;q=82" alt="Dr. James Wilson" loading="lazy">
+            <span class="booking-doctor-info"><strong>Dr. James Wilson</strong><small>Family Medicine</small><small>MD, Family Medicine</small><b>$90 <span>consultation</span></b></span>
+          </button>
+        </div>
+        <p class="booking-feedback" id="doctor-feedback" aria-live="polite"></p>
+      </section>
+      <section class="booking-step booking-when">
+        <div class="booking-step-heading"><span>02</span><div><h2>Pick a date &amp; time</h2><p>Available times update when you choose a doctor and date.</p></div></div>
+        <div class="booking-date-field">
+          <label for="appointment-date">Appointment date</label>
+          <input id="appointment-date" name="date" type="date" required disabled>
+        </div>
+        <fieldset class="time-slots" id="time-slots" disabled>
+          <legend>Available time slots</legend>
+          <div class="time-slot-options" id="time-slot-options">
+            <p class="slot-hint">Choose a doctor and date to view open times.</p>
+          </div>
+        </fieldset>
+      </section>
+      <section class="booking-step">
+        <div class="booking-step-heading"><span>03</span><div><h2>Tell us what you need</h2><p>A brief note helps your doctor prepare for your visit.</p></div></div>
+        <label class="reason-label" for="appointment-reason">Reason for consultation</label>
+        <textarea id="appointment-reason" name="reason" rows="4" maxlength="500" placeholder="Share a few details about what you'd like to discuss..." required></textarea>
+      </section>
+      <div class="booking-form-footer">
+        <p class="booking-demo-note">Demo appointments are saved in this browser only and are not sent to a clinic.</p>
+        <button class="button button-primary" type="submit">Confirm Appointment <span aria-hidden="true">→</span></button>
+      </div>
+      <p class="booking-feedback booking-submit-feedback" id="booking-feedback" role="status" aria-live="polite"></p>
+      <section class="booking-confirmation" id="booking-confirmation" hidden aria-live="polite">
+        <span class="confirmation-check" aria-hidden="true">✓</span>
+        <div><h2>Appointment requested!</h2><p id="confirmation-details"></p><span class="status-badge status-pending">Pending</span></div>
+        <a class="button button-primary" href="patient-dashboard.html#appointments">View My Appointments <span aria-hidden="true">→</span></a>
+      </section>
+    </form>
+  </main>
+</body>
+</html>

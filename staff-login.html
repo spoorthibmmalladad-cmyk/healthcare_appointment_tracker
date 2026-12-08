@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#10263e">
+  <meta name="description" content="Restricted MediCare hospital employee portal sign-in.">
+  <title>MediCare Staff Portal | Employee Access</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body class="staff-portal-page">
+  <main class="staff-portal-shell">
+    <section class="staff-portal-visual" aria-label="MediCare hospital employee portal">
+      <img class="staff-portal-photo" src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&amp;fit=crop&amp;w=1400&amp;h=1500&amp;q=88" alt="Doctor in a white coat providing professional hospital care" fetchpriority="high">
+      <div class="staff-visual-overlay"></div>
+      <div class="staff-visual-top">
+        <a class="staff-home-link" href="index.html"><span aria-hidden="true">←</span><svg class="home-nav-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="m3 8 7-5 7 5v8a1 1 0 0 1-1 1h-4v-5H8v5H4a1 1 0 0 1-1-1V8Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg><span>Back to Home</span></a>
+        <a class="staff-brand" href="index.html">
+          <span class="staff-brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 48 48" fill="none"><path d="M24 3 42 10v12c0 11.6-7.5 19.8-18 23C13.5 41.8 6 33.6 6 22V10L24 3Z" fill="currentColor"/><path d="M24 13v20M14 23h20" stroke="white" stroke-width="3.5" stroke-linecap="round"/></svg>
+          </span>
+          <span class="staff-brand-copy"><strong>MediCare</strong><small>EMPLOYEE PORTAL</small></span>
+        </a>
+      </div>
+      <div class="staff-visual-copy">
+        <span class="restricted-label"><span aria-hidden="true">◆</span> RESTRICTED ACCESS – STAFF MEMBERS ONLY</span>
+        <p class="staff-overline">ONE TEAM. ONE STANDARD OF CARE.</p>
+        <h1>MediCare<br>Staff Portal</h1>
+        <p class="staff-portal-subtitle">Authorized Hospital Personnel Only</p>
+        <p class="staff-visual-description">A dedicated workspace for the people who make exceptional care possible every day.</p>
+      </div>
+      <div class="staff-photo-caption"><span class="photo-caption-line"></span> Compassion starts with our people.</div>
+    </section>
+
+    <section class="staff-login-area">
+      <div class="staff-login-card">
+        <div class="staff-login-card-heading">
+          <span class="staff-card-icon" aria-hidden="true">
+            <svg viewBox="0 0 32 32" fill="none"><path d="M16 3 27 7v7.5c0 7.1-4.6 12.1-11 14.1C9.6 26.6 5 21.6 5 14.5V7l11-4Z" stroke="currentColor" stroke-width="1.8"/><path d="m11.5 15.8 3 3 6-6.2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+          <span class="staff-form-kicker">SECURE EMPLOYEE ACCESS</span>
+        </div>
+        <h2>Sign in to your workplace</h2>
+        <p class="staff-form-intro">Use your authorized employee credentials to continue.</p>
+
+        <form class="staff-auth-form" id="staff-login-form" novalidate>
+          <label for="employee-id">Employee ID</label>
+          <input id="employee-id" name="employeeId" type="text" placeholder="e.g. REC001" autocomplete="username" required>
+
+          <label for="staff-email">Official Staff Email</label>
+          <input id="staff-email" name="email" type="email" placeholder="name@medicare.com" autocomplete="email" required>
+
+          <label for="staff-password">Password</label>
+          <div class="staff-password-field">
+            <input id="staff-password" name="password" type="password" placeholder="Enter your password" autocomplete="current-password" required>
+            <button class="staff-password-toggle" type="button" data-password-toggle="staff-password" aria-label="Show password" aria-pressed="false">Show</button>
+          </div>
+
+          <div class="staff-auth-options">
+            <label class="staff-remember"><input name="remember" type="checkbox"><span>Remember me</span></label>
+            <a class="staff-forgot-link" href="mailto:it@medicare.com?subject=MediCare%20staff%20password%20assistance">Forgot Password?</a>
+          </div>
+
+          <button class="staff-submit-button" type="submit"><span>Secure Staff Login</span><span aria-hidden="true">→</span></button>
+          <p class="staff-auth-feedback" id="staff-login-feedback" role="alert" aria-live="assertive"></p>
+        </form>
+
+        <div class="staff-security-note"><span aria-hidden="true">▣</span><p>Staff access is monitored. Use only your assigned employee credentials.</p></div>
+        <p class="staff-demo-warning">College demo only. Browser storage is not secure enough for real hospital credentials or patient information.</p>
+      </div>
+      <footer class="staff-login-footer"><span>© <span class="auth-year">2026</span> MediCare Hospital</span><span>Confidential staff access</span></footer>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f6fbfb">
+  <title>Patient Login | MediCare</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body class="auth-page">
+  <aside class="auth-side auth-side-patient">
+    <div class="auth-side-top">
+      <a class="home-nav-link" href="index.html"><span class="home-nav-arrow" aria-hidden="true">←</span><svg class="home-nav-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="m3 8 7-5 7 5v8a1 1 0 0 1-1 1h-4v-5H8v5H4a1 1 0 0 1-1-1V8Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg><span>Back to Home</span></a>
+      <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 40 40" fill="none"><rect width="40" height="40" rx="13" fill="currentColor"/><path d="M20 9v22M9 20h22" stroke="white" stroke-width="4" stroke-linecap="round"/></svg></span><span>Medi<span>Care</span></span></a>
+    </div>
+    <div class="auth-side-copy"><span class="section-kicker">Your care, all in one place</span><h1>A healthier day starts with a simple step.</h1><p>Sign in to continue to your appointments and connect with the care team you trust.</p></div>
+    <span class="auth-side-footer">© <span class="auth-year">2026</span> MediCare · Made with care</span>
+  </aside>
+  <main class="auth-main">
+    <div class="auth-panel">
+      <span class="section-kicker">Patient portal</span>
+      <h2>Welcome Back!</h2>
+      <p>Login to manage your healthcare appointments.</p>
+      <p class="registration-notice" id="registration-notice" role="status" aria-live="polite" hidden></p>
+      <form class="auth-form" id="patient-login-form" novalidate>
+        <label for="patient-email">Email address</label>
+        <input id="patient-email" name="email" type="email" placeholder="you@example.com" autocomplete="email" required>
+        <label for="patient-password">Password</label>
+        <div class="password-field">
+          <input id="patient-password" name="password" type="password" placeholder="Enter your password" autocomplete="current-password" required>
+          <button class="password-toggle" type="button" data-password-toggle="patient-password" aria-label="Show password" aria-pressed="false">Show</button>
+        </div>
+        <div class="auth-options">
+          <label class="remember-option"><input id="remember-patient" name="remember" type="checkbox"><span>Remember me</span></label>
+          <button class="auth-inline-link" id="forgot-password-toggle" type="button" aria-expanded="false" aria-controls="forgot-password-panel">Forgot password?</button>
+        </div>
+        <button class="button button-primary" type="submit">Login <span aria-hidden="true">→</span></button>
+        <p class="auth-feedback" id="patient-login-feedback" role="status" aria-live="polite"></p>
+      </form>
+      <form class="auth-reset-form" id="forgot-password-panel" hidden novalidate>
+        <h3>Reset demo password</h3>
+        <p>Enter your registered email and a new password (at least 8 characters).</p>
+        <label for="reset-email">Email address</label>
+        <input id="reset-email" name="email" type="email" placeholder="you@example.com" autocomplete="email" required>
+        <label for="reset-password">New password</label>
+        <div class="password-field">
+          <input id="reset-password" name="password" type="password" placeholder="Choose a new password" autocomplete="new-password" required minlength="8">
+          <button class="password-toggle" type="button" data-password-toggle="reset-password" aria-label="Show password" aria-pressed="false">Show</button>
+        </div>
+        <button class="button button-outline" type="submit">Update demo password</button>
+        <p class="auth-feedback" id="reset-feedback" role="status" aria-live="polite"></p>
+      </form>
+      <p class="auth-switch">New to MediCare? <a href="patient-register.html">Create an account</a></p>
+      <p class="auth-demo-note">College demo only: accounts are stored in this browser's localStorage. Do not use real or reused passwords.</p>
+    </div>
+  </main>
+</body>
+</html>

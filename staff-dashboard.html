@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#10263e">
+  <title>Staff Dashboard | MediCare</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body class="staff-dashboard-page">
+  <header class="staff-dashboard-header">
+    <a class="staff-brand" href="staff-dashboard.html">
+      <span class="staff-brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 48 48" fill="none"><path d="M24 3 42 10v12c0 11.6-7.5 19.8-18 23C13.5 41.8 6 33.6 6 22V10L24 3Z" fill="currentColor"/><path d="M24 13v20M14 23h20" stroke="white" stroke-width="3.5" stroke-linecap="round"/></svg>
+      </span>
+      <span class="staff-brand-copy"><strong>MediCare</strong><small>EMPLOYEE PORTAL</small></span>
+    </a>
+    <div class="staff-header-user"><span class="staff-header-avatar" id="staff-avatar">M</span><span class="staff-header-identity"><strong id="staff-header-name">Staff member</strong><small id="staff-header-role">Hospital employee</small></span><button class="staff-logout-button" id="staff-logout" type="button">Log out <span aria-hidden="true">↗</span></button></div>
+  </header>
+  <div class="staff-dashboard-layout" id="staff-dashboard" hidden>
+    <aside class="staff-sidebar" aria-label="Staff portal navigation">
+      <span class="staff-sidebar-label">WORKSPACE</span>
+      <a class="staff-sidebar-link active" href="#overview"><span aria-hidden="true">▦</span> Overview</a>
+      <a class="staff-sidebar-link" href="#staff-appointments"><span aria-hidden="true">▤</span> Appointment Desk</a>
+      <a class="staff-sidebar-link" href="#staff-profile"><span aria-hidden="true">♙</span> My Profile</a>
+      <div class="staff-sidebar-footer"><span class="staff-sidebar-status"></span> Authorized staff session</div>
+    </aside>
+    <main class="staff-dashboard-main" id="overview">
+      <section class="staff-dashboard-welcome">
+        <div><span class="staff-dashboard-kicker">MEDICARE HOSPITAL · STAFF WORKSPACE</span><h1>Welcome, <span id="staff-name">Team member</span></h1><p id="staff-welcome-role">Your work helps make every patient visit better.</p></div>
+        <div class="staff-role-chip" id="staff-role-chip">STAFF</div>
+      </section>
+
+      <section class="staff-profile-strip" id="staff-profile" aria-label="Employee details">
+        <div class="staff-profile-cell"><span>EMPLOYEE</span><strong id="staff-profile-name">—</strong></div>
+        <div class="staff-profile-cell"><span>EMPLOYEE ID</span><strong id="staff-profile-id">—</strong></div>
+        <div class="staff-profile-cell"><span>DESIGNATION</span><strong id="staff-designation">—</strong></div>
+        <div class="staff-profile-cell"><span>HOSPITAL</span><strong id="staff-hospital">MediCare Hospital</strong></div>
+      </section>
+
+      <section class="staff-feature-panel" id="staff-feature-panel">
+        <div class="staff-panel-heading"><span class="staff-dashboard-kicker">YOUR WORKSPACE</span><h2 id="staff-feature-title">Hospital operations</h2><p id="staff-feature-description">Review current schedules and support the care team.</p></div>
+        <div class="staff-metrics">
+          <article class="staff-metric"><span class="staff-metric-icon" aria-hidden="true">▤</span><div><span>UPCOMING APPOINTMENTS</span><strong id="staff-upcoming-count">0</strong></div></article>
+          <article class="staff-metric"><span class="staff-metric-icon staff-metric-amber" aria-hidden="true">◷</span><div><span>AWAITING CONFIRMATION</span><strong id="staff-pending-count">0</strong></div></article>
+          <article class="staff-metric"><span class="staff-metric-icon staff-metric-green" aria-hidden="true">✓</span><div><span>CONFIRMED</span><strong id="staff-confirmed-count">0</strong></div></article>
+        </div>
+      </section>
+
+      <section class="staff-admin-section" id="admin-staff-section" hidden>
+        <div class="staff-section-heading"><div><span class="staff-dashboard-kicker">AUTHORIZED PERSONNEL</span><h2>Staff directory</h2></div><span class="staff-admin-tag">ADMINISTRATOR VIEW</span></div>
+        <div class="staff-directory-list" id="staff-directory-list"></div>
+      </section>
+
+      <section class="staff-appointments-section" id="staff-appointments">
+        <div class="staff-section-heading"><div><span class="staff-dashboard-kicker">SCHEDULE OVERVIEW</span><h2>Appointment desk</h2></div><span class="staff-section-note">Upcoming patient appointments</span></div>
+        <div class="staff-appointments-list" id="staff-appointments-list" aria-live="polite"></div>
+        <p class="staff-data-feedback" id="staff-data-feedback" role="status" aria-live="polite"></p>
+      </section>
+      <p class="staff-dashboard-disclaimer">Demonstration portal only. Staff roles and appointment changes are stored in this browser and are not protected by a server.</p>
+    </main>
+  </div>
+</body>
+</html>
